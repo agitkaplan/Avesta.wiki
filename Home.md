@@ -24,6 +24,8 @@ User and Acess Keys are indirect modules.
 * Groups don't have settings.
 * Apps can have access keys can only read their app settings.
 * Setting Vault has an API to expose settings.
+* Admin can export/import hierarchy with keys or keys-values.
+* While importing default behaviour is to read hierarchies as readonly.
 
 ## Deployment ##
 * Deployment will be done via "deployment instructions".
