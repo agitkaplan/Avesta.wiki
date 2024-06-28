@@ -1,1 +1,35 @@
-Welcome to the Avesta wiki!
+This is the the technical blue print of the project.
+
+It has 3 main features.
+* Setting Vault
+* Deployment Manager
+* Comparison Manager
+
+User and Acess Keys are indirect modules.
+
+## Setting Vault ## 
+* We need a hierarchical system. 
+* There will be groups and apps in the hierarchy.
+* Groups can have sub groups.
+* Apps cannot have sub items.
+* Apps have settings.
+* Groups don't have settings.
+* Groups and apps can have access keys.
+* Access keys have permissions of read, write.
+* Group access keys can access all sub items.
+* App Access keys can only access their apps.
+* Setting Vault has an API to expose settings.
+
+## Deployment ##
+* Deployment will be done via "deployment instructions".
+* For the begining deployment instructions will be only SET and DELETE
+* Deployment instructions will be created under branches.
+* Instructions will be applied hierarchy based or all at once if hierarchy path is not provided.
+* Users can create instructions for any hierarchy path, but only can apply paths they have permission for.
+
+
+## Comparison ##
+* Comparison can be done between apps and apps
+* Comparison can be done as key or key-value
+* The system will be capable of to create deployment instructions to synch settings which are choosen.
+
