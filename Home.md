@@ -7,6 +7,14 @@ It has 3 main features.
 
 User and Acess Keys are indirect modules.
 
+## Users ##
+* There are two roles: admin and regular user
+* Admin can change all settings, adding hierarcihes, changing setting etc
+* Regular users can create/delete branches create instructions to them, run the instructions which they have permission for.
+* Bot users cannot login but only use api
+* Bot or human users can have access keys for api.
+* Human users use their access keys to access api through CLI, this will provide easier integration with Git.
+
 ## Setting Vault ## 
 * We need a hierarchical system. 
 * There will be groups and apps in the hierarchy.
@@ -14,10 +22,7 @@ User and Acess Keys are indirect modules.
 * Apps cannot have sub items.
 * Apps have settings.
 * Groups don't have settings.
-* Groups and apps can have access keys.
-* Access keys have permissions of read, write.
-* Group access keys can access all sub items.
-* App Access keys can only access their apps.
+* Apps can have access keys can only read their app settings.
 * Setting Vault has an API to expose settings.
 
 ## Deployment ##
